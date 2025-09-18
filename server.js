@@ -26,4 +26,4 @@ app.use((req, res) => {
     res.status(404).send('Página não encontrada');
 });
 
-app.listen(PORT, () => console.log(`Atividade 2 rodando na porta ${PORT}`));
+app.listen(PORT, () => console.log(`Atividade 4 rodando na porta ${PORT}`));
